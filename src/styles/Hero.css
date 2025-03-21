@@ -130,6 +130,10 @@
     gap: 1rem;
     margin-top: 2rem;
   }
+
+.reglink img{
+height:100px;
+}
   .heronav span{
     /* margin-left: 10%; */
 
