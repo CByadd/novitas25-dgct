@@ -49,7 +49,7 @@ const Hero = () => {
 <h4 className="slate">Slated to be on 29-03-2025</h4>
 <div className="reglink">
 <h4 className="scan">Scan The Qrcode For Registration</h4>
-<img src="https://res.cloudinary.com/djakdhxoi/image/upload/v1742381023/WhatsApp_Image_2025-03-19_at_16.11.22_57030e54_fuhdlm.jpg" alt="qr code" className="qrcode" />
+<img src="https://res.cloudinary.com/dvmuf6jfj/image/upload/v1742529125/frame_jbc4xb.png" />
 <h4>or <br/></h4>
 {/* <p>https://forms.gle/U3dCYYSZQH2j4oT96</p> */}
 <button className="register-btn" onClick={() => window.open("https://forms.gle/U3dCYYSZQH2j4oT96", "_blank")}>
