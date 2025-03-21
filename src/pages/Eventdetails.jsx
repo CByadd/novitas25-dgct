@@ -56,7 +56,7 @@ const EventDetail = () => {
        {/* <p>- {event.ac}</p> */}
         
       </p>
-      
+      <p>{event.s2}</p>
       
     </span>
        </div>
